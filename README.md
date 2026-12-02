@@ -34,7 +34,15 @@ Pulo- As pernas do personagem diminuem, como molas ganahndo pressão, o personag
 
 Receber dano- O personagem vai para trás com sua cintura indo primeiro, como se tivesse sido golpado fortemente
 
-morrer-  O personagem começa a derreter e então vira uma poça de gosma negra no chão
+<img width="640" height="640" alt="sprite-animation_GoopyTakeDamage" src="https://github.com/user-attachments/assets/880cdf6f-dedc-4e6f-ac78-d85bd7b5e585" />
+<img width="2560" height="1920" alt="sprite_sheet_GoopyTakeDamage" src="https://github.com/user-attachments/assets/51732d3f-3504-4dc4-b7a6-3bafc1d453a0" />
+
+
+
+morrer-  O personagem começa a derreter e então vira uma poça de gosma rosa no chão
+
+<img width="640" height="640" alt="sprite-animation_GoopyDie" src="https://github.com/user-attachments/assets/2bc0d3f6-457e-4b18-a247-676f28051d20" />
+<img width="640" height="640" alt="sprite_sheet_GoopyDie" src="https://github.com/user-attachments/assets/442e57e3-685b-451d-a882-d500060939dd" />
 
 -Pre-Requisitos Tecnicos-
 Tamanho do Quadro:
