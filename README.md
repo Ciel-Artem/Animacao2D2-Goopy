@@ -56,6 +56,12 @@ morrer-  O personagem começa a derreter e então vira uma poça de gosma rosa n
 <img width="640" height="640" alt="sprite-animation_GoopyDie" src="https://github.com/user-attachments/assets/2bc0d3f6-457e-4b18-a247-676f28051d20" />
 <img width="640" height="640" alt="sprite_sheet_GoopyDie" src="https://github.com/user-attachments/assets/442e57e3-685b-451d-a882-d500060939dd" />
 
+
+Spritesheet Geral
+<img width="3974" height="3383" alt="SpriteSheetGoopy" src="https://github.com/user-attachments/assets/7270b9cc-7a48-4a90-bdab-780097d59415" />
+
+
+
 -Pre-Requisitos Tecnicos-
 
 Tamanho do Quadro: 
