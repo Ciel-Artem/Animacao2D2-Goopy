@@ -20,7 +20,8 @@ Idle- O personagem ficara parado com uma mão na cintura, ele fara movimento de 
 
 Idle2- O personagem fica de uma forma semi-derretida, quase como um sorvete derretendo no sol
 <img width="640" height="640" alt="Spritesheet_GoopyIdle2Transition" src="https://github.com/user-attachments/assets/2a5446c1-36ed-4a48-a1d9-c05cf718fc67" />
-<img width="1920" height="1280" alt="Spritesheet_GoopyIdle2Transition" src="https://github.com/user-attachments/assets/30272851-bf05-42b9-a95a-989b8ea3b8e0" />
+<img width="640" height="640" alt="Sprite-animation_GoopyIdle2transition" src="https://github.com/user-attachments/assets/91cfe27c-7d9a-4fcd-9bf5-ea0908bee232" />
+
 
 <img width="640" height="640" alt="Spritesheet_GoopyIdle2" src="https://github.com/user-attachments/assets/e99349d5-16a5-43c7-b4aa-5da7a26d59cb" />
 <img width="640" height="640" alt="Sprite-animation_GoopyIdle2" src="https://github.com/user-attachments/assets/8d394760-3b3c-4fd7-a262-2efd71b491c5" />
